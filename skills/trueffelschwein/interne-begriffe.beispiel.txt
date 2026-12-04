@@ -1,0 +1,26 @@
+# Vorlage: als interne-begriffe.txt kopieren und mit eigenen Namen füllen.
+# Ein Begriff je Zeile, ganze Wörter, Groß-/Kleinschreibung egal, # = Kommentar.
+# Diese Begriffe dürfen nie in einer Websuche stehen.
+
+# Eigene Firmen
+Musterfirma GmbH
+
+# Personen
+Mustermann
+
+# Kunden, Projekte, Standorte
+Projekt Nordstern
+
+# Partner
+Partner AG
+
+# Kauf- oder Geschäftsabsicht (nie in einer Suche, auch nicht ohne Firmennamen)
+# Bewusst nicht: „Übernahme“ allein (Normübernahme), „acquisition“ (data acquisition)
+Firmenübernahme
+Unternehmensübernahme
+Übernahmeangebot
+takeover
+Due Diligence
+Kaufinteresse
+Firmenkauf
+Unternehmenskauf

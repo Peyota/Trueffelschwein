@@ -1,0 +1,4 @@
+# Persönliche Liste interner Begriffe: gehört nie ins Repo
+interne-begriffe.txt
+__pycache__/
+*.pyc
